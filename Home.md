@@ -1,3 +1,3 @@
-Welcome to the betterinformatics wiki!
+Welcome to the Better Informatics wiki!
 
-Note to self: Hacky pull every second `while true; do git pull --ff-only; sleep 1; done`
+Visit the pages in the sidebar.
